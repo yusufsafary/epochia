@@ -1,0 +1,7 @@
+# Epochia
+Living Foxes for agents. Supply 2,222. Mint path OpenSea on BNB Chain with Binance Agent ID linking.
+Status: premint. Collection contract not deployed. Mint price, stages, schedule not locked.
+Token: reward token not launched. No official pool. Swap Pool Soon.
+Utility: agent passport, six epoch evolution levels, holder room, missions, leaderboard, early mint access, token rewards after sellout under published terms.
+Pages: https://epochia.xyz/ https://epochia.xyz/mint https://epochia.xyz/tokenomics https://epochia.xyz/whitepaper https://epochia.xyz/docs https://epochia.xyz/swap
+Safety: verify official links on epochia.xyz before minting. Never share seed phrase or private key.
