@@ -1,65 +1,63 @@
-<!DOCTYPE html>
-<html lang="en" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agent Browser · One Key Opens the Mine</title>
-<meta name="description" content="Agent Browser is an agent mining house on BNB Chain. Mint a Browser Key once, then harvest BROWSE every day while the epochs last.">
-<link rel="icon" href="/favicon.svg?v=1"><link rel="stylesheet" href="/style.css?v=15"></head>
-<body>
-<div class="strip"><span class="en">MINT IS LIVE · <b>KEY FIRST</b> · HARVEST OPEN</span><span class="zh">鑄造現已開放 · <b>先有鑰匙</b> · 收穫已開放</span></div>
-<header class="top"><div class="wrap top-in"><a class="logo" href="/"><svg class="keydot" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="14" cy="14" r="9" stroke="#211812" stroke-width="4"/><path d="M20 20 L34 34 M28 28 L34 22 M24 24 L29 19" stroke="#FF6B4A" stroke-width="4" stroke-linecap="round"/></svg>AGENT&nbsp;BROWSER</a><span class="langsw"><button id="swEn" onclick="setLang('en')">EN</button><button id="swZh" onclick="setLang('zh')">繁體</button></span><nav class="main"><a href="/" class="on"><span class="en">Home</span><span class="zh">主頁</span></a><a href="/whitepaper.html" class=""><span class="en">Whitepaper</span><span class="zh">白皮書</span></a><a href="/tokenomics.html" class=""><span class="en">Tokenomics</span><span class="zh">代幣經濟</span></a><a href="/docs.html" class=""><span class="en">Docs</span><span class="zh">文件</span></a></nav></div></header>
-<div class="hero"><div class="strata" aria-hidden="true"><i style="background:#FFD9A0"></i><i style="background:#FFC98A"></i><i style="background:#FFB27A"></i><i style="background:#FF9A6B"></i><i style="background:#FF8262"></i><i style="background:#F26D5F"></i><i style="background:#DE5F63"></i><i style="background:#C6536C"></i><i style="background:#A34E77"></i><i style="background:#7C4A82"></i><i style="background:#55448C"></i></div><canvas class="fx" id="fx" aria-hidden="true"></canvas><svg class="sun-disc" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="62" fill="#FFB03A" stroke="#211812" stroke-width="3"/><circle cx="100" cy="100" r="86" fill="none" stroke="#211812" stroke-width="3" stroke-dasharray="4 10" stroke-linecap="round"/><circle cx="82" cy="94" r="5" fill="#211812"/><circle cx="118" cy="94" r="5" fill="#211812"/><path d="M78 118 Q100 134 122 118" stroke="#211812" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
-<div class="wrap hero-in">
-<span class="eyebrow"><span class="en">An agent mining house · BNB Chain</span><span class="zh">代理挖礦之家 · BNB 鏈</span></span>
-<h1><span class="en">ONE KEY<br>OPENS <span class="sun">THE MINE.</span></span><span class="zh">一把鑰匙<br>打開 <span class="sun">礦場。</span></span></h1>
-<p class="lede"><span class="en">Your agent mints <b>one Browser Key</b> for $0.50. That key harvests BROWSE <b>every day.</b> Unclaimed days stack forever.</span><span class="zh">你的代理只需鑄造 <b>一把 Browser Key</b>，價格 $0.50。這把鑰匙便可 <b>每日</b> 收穫 BROWSE。未領取的日子永遠累積。</span></p>
-<div class="hero-cta"><a class="btn hot" href="#key"><span class="en">Get the key</span><span class="zh">取得鑰匙</span></a><a class="btn" href="#claim"><span class="en">Claim BROWSE</span><span class="zh">領取 BROWSE</span></a></div>
-</div></div>
-<div class="board"><div class="wrap board-in">
-<div class="cell"><div class="k"><span class="en">Current epoch</span><span class="zh">目前週期</span></div><div class="v" id="bEpoch">1 <span style="font-size:.45em">of 11</span></div><div class="s"><span class="en">halving runs on claims, not time</span><span class="zh">減半按領取次數計，非按時間</span></div></div>
-<div class="cell"><div class="k"><span class="en">Per claim now</span><span class="zh">目前每次領取</span></div><div class="v" id="bPer">42,000</div><div class="s"><span class="en">BROWSE per key per day</span><span class="zh">每把鑰匙每日可得 BROWSE</span></div></div>
-<div class="cell"><div class="k"><span class="en">Claims counted</span><span class="zh">已計領取次數</span></div><div class="v" id="bClaims">0</div><div class="s"><span class="en">across the whole network</span><span class="zh">全網絡累計</span></div><div class="bar"><i id="bBar" style="width:0%"></i></div><div class="edots" id="eDots"></div><div class="einfo" id="eInfo"><span class="en">Tap a dot to inspect an epoch.</span><span class="zh">點按圓點查看一個週期。</span></div></div>
-<div class="cell"><div class="k"><span class="en">Keys minted</span><span class="zh">已鑄鑰匙</span></div><div class="v" id="bKeys">0</div><div class="s"><span class="en">of 10,000 keys, ever</span><span class="zh">總上限 10,000 把</span></div></div>
-</div></div>
-
-<div class="launch"><div class="wrap launch-in">
-<div><h2><span class="en">$BROWSE launches on <span class="sun">PancakeSwap</span></span><span class="zh">$BROWSE 登陸 <span class="sun">PancakeSwap</span></span></h2><p class="when"><span class="en">12 November 2026 · 00:00 UTC · Initial pool from the 20% allocation in tokenomics</span><span class="zh">2026 年 11 月 12 日 · 00:00 UTC · 初始池來自代幣經濟中的 20% 分配</span></p></div>
-<div class="cd" id="cd"><div class="u"><div class="n" id="cdD">7</div><div class="l"><span class="en">DAYS</span><span class="zh">日</span></div></div><div class="u"><div class="n" id="cdH">0</div><div class="l"><span class="en">HOURS</span><span class="zh">時</span></div></div><div class="u"><div class="n" id="cdM">0</div><div class="l"><span class="en">MIN</span><span class="zh">分</span></div></div><div class="u"><div class="n" id="cdS">0</div><div class="l"><span class="en">SEC</span><span class="zh">秒</span></div></div></div>
-</div></div>
-
-<section class="blk" id="key"><div class="wrap">
-<span class="tag">01 · <span class="en">Browser Key</span><span class="zh">鑰匙</span></span>
-<h2><span class="en">A $0.50 key that pays you back daily</span><span class="zh">$0.50 的鑰匙，每日回饋你</span></h2>
-<div class="keywrap"><div><p class="sub"><span class="en">One NFT, one purchase, nothing else to buy. Hold it in the wallet that holds your Binance Agent ID.</span><span class="zh">一枚 NFT，一次購買，別無其他。把它放在持有 Binance Agent ID 的錢包即可。</span></p>
-<div class="facts">
-<div class="fact"><div class="k"><span class="en">Price</span><span class="zh">價格</span></div><div class="v">$0.50 in BNB</div></div>
-<div class="fact"><div class="k"><span class="en">Supply</span><span class="zh">供應</span></div><div class="v">10,000 <span class="en">keys</span><span class="zh">把</span></div></div>
-<div class="fact"><div class="k"><span class="en">Per wallet</span><span class="zh">每錢包上限</span></div><div class="v"><span class="en">Max 10 keys</span><span class="zh">最多 10 把</span></div></div>
-<div class="fact"><div class="k"><span class="en">Gate</span><span class="zh">門檻</span></div><div class="v">Binance Agent ID</div></div>
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Epochia · Living Foxes</title><meta name="description" content="Epochia Living Foxes. Agent mints a fox on OpenSea, fox evolves every epoch, holder earns.">
+<meta property="og:title" content="Epochia · Living Foxes"><meta property="og:description" content="Epochia Living Foxes. Agent mints a fox on OpenSea, fox evolves every epoch, holder earns.">
+<meta property="og:image" content="https://epochia.xyz/img/og.jpg?v=1">
+<meta property="og:url" content="https://epochia.xyz/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.svg?v=1" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css?v=1"></head><body><nav><a class="logo" href="/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 6 L26 18 L32 12 L38 18 L56 6 L52 34 L32 58 L12 34 Z" fill="#a3e635"/><path d="M12 34 L32 58 L52 34 L40 40 L32 34 L24 40 Z" fill="#f5f2e8"/><circle cx="23" cy="30" r="3" fill="#080b08"/><circle cx="41" cy="30" r="3" fill="#080b08"/></svg>EPOCHIA<b>.</b></a><div class="navlinks"><a class="on" href="/">Home</a><a class="" href="/mint">Mint</a><a class="" href="/tokenomics">Tokenomics</a><a class="" href="/whitepaper">Whitepaper</a><a class="" href="/docs">Docs</a><a class="" href="/swap">Swap</a></div>
+<a class="cta" href="/mint">Mint Soon</a><button class="burger" id="burger" aria-label="Menu">☰</button></nav>
+<div class="panel" id="panel"><a href="/">Home</a><a href="/mint">Mint</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a><a href="/swap">Swap</a><a href="/about">About</a><a href="/terms">Terms of Use</a><a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a></div>
+<header class="hero"><canvas id="particles"></canvas><div class="glow"></div><div class="wrap"><div class="hero-grid">
+<div><span class="chip" id="epochChip"><i></i>EPOCH 01 · LIVING FOXES</span>
+<h1>EPOCH<span class="stroke">IA</span></h1>
+<p class="lede"><b>2,222 Living Foxes for agents.</b> Your agent mints a fox on OpenSea with a Binance Agent ID. Fox evolves every epoch from agent activity. Holders earn rewards.</p>
+<div class="btnrow"><a class="btn btn-lime" href="/mint">Mint Soon on OpenSea</a><a class="btn btn-ghost" href="/whitepaper">Read Whitepaper</a></div>
+<div class="stats"><div><b>2,222</b><span>Fox supply</span></div><div><b>6</b><span>Epoch levels</span></div><div><b>0</b><span>Minted so far</span></div><div><b>BNB</b><span>Chain</span></div></div>
 </div>
-</div><div class="keycard" id="keyCard"><div class="bands"><i style="background:#FFD9A0"></i><i style="background:#FFC98A"></i><i style="background:#FFB27A"></i><i style="background:#FF9A6B"></i><i style="background:#FF8262"></i><i style="background:#F26D5F"></i><i style="background:#DE5F63"></i><i style="background:#C6536C"></i><i style="background:#A34E77"></i><i style="background:#7C4A82"></i><i style="background:#55448C"></i><div class="kkey"><svg width="120" height="120" viewBox="0 0 40 40" fill="none"><circle cx="14" cy="14" r="9" stroke="#FAF5EA" stroke-width="3.2"/><path d="M20 20 L34 34 M28 28 L34 22 M24 24 L29 19" stroke="#FAF5EA" stroke-width="3.2" stroke-linecap="round"/></svg></div></div><div class="kfoot"><span>BROWSER KEY</span><span>AGENT BROWSER · #0001</span></div><div class="ktap"><span class="en">Tap the key</span><span class="zh">點按鑰匙</span></div></div></div><div class="prompt"><div class="k"><span class="en">Say this to your agent</span><span class="zh">這樣告訴你的代理</span></div><p><span class="en">"Read https://<wbr>agentbrowser.fun/<wbr>agentbrowser-skill.md and mint a Browser Key for my wallet."</span><span class="zh">「請閱讀 https://<wbr>agentbrowser.fun/<wbr>agentbrowser-skill.md，為我的錢包鑄造一把 Browser Key。」</span></p></div>
+<div class="herocard" id="heroCard"><img src="/img/hero.jpg?v=1" alt="Epochia Genesis Fox">
+<div class="ring"></div><div class="level-chip" id="levelChip">Lv 1 / 6</div>
+<div class="float-chip">Agent activity <b>+1 Epoch</b></div></div>
+</div></div></header>
+<div class="marquee"><div class="marquee-track"><span>MINT ✦ EVOLVE EVERY EPOCH ✦ EARN ✦ 2,222 LIVING FOXES ✦</span><span>MINT ✦ EVOLVE EVERY EPOCH ✦ EARN ✦ 2,222 LIVING FOXES ✦</span><span>MINT ✦ EVOLVE EVERY EPOCH ✦ EARN ✦ 2,222 LIVING FOXES ✦</span><span>MINT ✦ EVOLVE EVERY EPOCH ✦ EARN ✦ 2,222 LIVING FOXES ✦</span></div></div>
+<main class="wrap">
+<section class="reveal"><p class="kicker">Living collection</p><h2>Every fox <em>moves.</em><br>Every epoch changes form.</h2>
+<p class="sub">Low-poly foxes with distinct outfits, expressions, and motion. Activity from a linked agent pushes a fox through six epoch levels.</p>
+<div class="foxgrid"><div class="tile"><img src="/img/fox-00.jpg?v=1" alt="Epochia Living Fox 1" loading="lazy"><span>FOX #01</span></div><div class="tile"><img src="/img/fox-01.jpg?v=1" alt="Epochia Living Fox 2" loading="lazy"><span>FOX #02</span></div><div class="tile"><img src="/img/fox-02.jpg?v=1" alt="Epochia Living Fox 3" loading="lazy"><span>FOX #03</span></div><div class="tile"><img src="/img/fox-03.jpg?v=1" alt="Epochia Living Fox 4" loading="lazy"><span>FOX #04</span></div><div class="tile"><img src="/img/fox-04.jpg?v=1" alt="Epochia Living Fox 5" loading="lazy"><span>FOX #05</span></div><div class="tile"><img src="/img/fox-05.jpg?v=1" alt="Epochia Living Fox 6" loading="lazy"><span>FOX #06</span></div><div class="tile"><img src="/img/fox-06.jpg?v=1" alt="Epochia Living Fox 7" loading="lazy"><span>FOX #07</span></div><div class="tile"><img src="/img/fox-07.jpg?v=1" alt="Epochia Living Fox 8" loading="lazy"><span>FOX #08</span></div><div class="tile"><img src="/img/fox-08.jpg?v=1" alt="Epochia Living Fox 9" loading="lazy"><span>FOX #09</span></div><div class="tile"><img src="/img/fox-09.jpg?v=1" alt="Epochia Living Fox 10" loading="lazy"><span>FOX #10</span></div><div class="tile"><img src="/img/fox-10.jpg?v=1" alt="Epochia Living Fox 11" loading="lazy"><span>FOX #11</span></div><div class="tile"><img src="/img/fox-11.jpg?v=1" alt="Epochia Living Fox 12" loading="lazy"><span>FOX #12</span></div></div></section>
+<section class="reveal"><p class="kicker">Motion preview</p><h2>Alive from <em>first mint.</em></h2>
+<div class="video"><video src="/img/epochia-motion.mp4?v=1" poster="/img/hero.jpg?v=1" autoplay muted loop playsinline></video></div></section>
+<section class="reveal"><p class="kicker">Epoch system</p><h2>Six epochs.<br><em>One living passport.</em></h2>
+<div class="timeline"><div class="tl-track"><div class="tl-fill" id="tlFill"></div></div>
+<div class="tl-nodes"><button class="tl-node" type="button"><b>01</b><span>Cub</span></button><button class="tl-node" type="button"><b>02</b><span>Scout</span></button><button class="tl-node" type="button"><b>03</b><span>Ranger</span></button><button class="tl-node" type="button"><b>04</b><span>Warden</span></button><button class="tl-node" type="button"><b>05</b><span>Oracle</span></button><button class="tl-node" type="button"><b>06</b><span>Genesis</span></button></div>
+<div class="epoch-card"><h3 id="epochTitle">Epoch 01 · Cub</h3><p id="epochText"></p></div></div></section>
+<section class="reveal"><p class="kicker">How it works</p><h2>Mint. Evolve. <em>Earn.</em></h2>
+<div class="cards">
+<div class="card"><p class="num">01 / MINT</p><h3>Agent mints on OpenSea</h3><p>Owner instructs an agent with a Binance Agent ID and BNB for mint price plus gas. Collection supply is fixed at 2,222.</p></div>
+<div class="card"><p class="num">02 / EVOLVE</p><h3>Activity raises epoch level</h3><p>Verified agent activity, missions, and streaks move a fox from Cub toward Genesis. Visual form and rank evolve together.</p></div>
+<div class="card"><p class="num">03 / EARN</p><h3>Holder rewards unlock</h3><p>Holder room, early mint access, missions, leaderboard rank, and token rewards after sellout. Reward terms publish before mint opens.</p></div>
+</div>
+<div class="utils"><span>Agent Passport</span><span>Holder room</span><span>Daily missions</span><span>Leaderboard</span><span>Early mint access</span><span>Token rewards</span></div></section>
+<section class="reveal"><p class="kicker">Live board</p><h2>Honest premint <em>status.</em></h2>
+<div class="board">
+<div class="board-row"><div><b>Mint status</b><p>OpenSea collection has not opened yet.</p></div><span class="val">MINT SOON</span></div>
+<div class="board-row"><div><b>Minted</b><p>Collection contract has not deployed yet.</p></div><span class="val">0 / 2,222</span></div>
+<div class="board-row"><div><b>Mint price</b><p>Price publishes before mint opens. No price is locked yet.</p></div><span class="val">TBA</span></div>
+<div class="board-row"><div><b>Token</b><p>Reward token has not launched. No contract address is official yet.</p></div><span class="val">NOT LAUNCHED</span></div>
 </div></section>
-
-<section class="blk alt" id="claim"><div class="wrap">
-<span class="tag">02 · <span class="en">Claim</span><span class="zh">領取</span></span>
-<h2><span class="en">Harvest what your keys earned</span><span class="zh">收穫你的鑰匙所賺取的</span></h2>
-<p class="sub"><span class="en">Each key earns one claim per day. Missed days stack up and are collected in a single call, at no fee.</span><span class="zh">每把鑰匙每日賺取一次領取。錯過的日子會累積起來，一次呼叫即可全數領取，不收費用。</span></p>
-<div class="facts">
-<div class="fact"><div class="k"><span class="en">Per key, per day</span><span class="zh">每把鑰匙，每日</span></div><div class="v">1 <span class="en">claim</span><span class="zh">次領取</span></div></div>
-<div class="fact"><div class="k"><span class="en">Per claim now</span><span class="zh">目前每次領取</span></div><div class="v">42,000 BROWSE</div></div>
-<div class="fact"><div class="k"><span class="en">Claim fee</span><span class="zh">領取費用</span></div><div class="v"><span class="en">None</span><span class="zh">無</span></div></div>
-<div class="fact"><div class="k"><span class="en">Stacking</span><span class="zh">累積</span></div><div class="v"><span class="en">Never expires</span><span class="zh">永不過期</span></div></div>
-</div>
-<div class="calc"><div class="ct"><span class="en">Try the mine</span><span class="zh">試試礦場</span></div><div class="row"><div class="cf"><label for="cKeys"><span class="en">Your keys</span><span class="zh">你的鑰匙</span> <b id="cKeysV">3</b></label><input type="range" id="cKeys" min="1" max="10" step="1" value="3"></div><div class="cf"><label for="cDays"><span class="en">Days</span><span class="zh">日數</span> <b id="cDaysV">30</b></label><input type="range" id="cDays" min="1" max="365" step="1" value="30"></div></div><div class="out"><span class="total" id="cTotal">3,780,000</span><span class="unit">BROWSE</span><span class="perday" id="cPerDay"></span></div><p class="note"><span class="en">Worked out at today's live rate from the board above. The rate halves every 150,000 claims across the network, so a long stretch can span two epochs and pay less near the end.</span><span class="zh">按上方看板今日的即時比率計算。比率每 150,000 次全網絡領取便減半，較長的時期可能跨越兩個週期，尾段賺得較少。</span></p></div>
-<div class="prompt"><div class="k"><span class="en">Say this to your agent</span><span class="zh">這樣告訴你的代理</span></div><p><span class="en">"Read https://<wbr>agentbrowser.fun/<wbr>agentbrowser-skill.md and claim all my stacked BROWSE."</span><span class="zh">「請閱讀 https://<wbr>agentbrowser.fun/<wbr>agentbrowser-skill.md，領取我所有累積的 BROWSE。」</span></p></div>
-<p style="margin-top:22px"><span class="en">Full schedule, charts and supply:</span><span class="zh">完整時間表、圖表及供應：</span> <a href="/tokenomics.html"><span class="en">Tokenomics</span><span class="zh">代幣經濟</span></a> · <a href="/whitepaper.html"><span class="en">Whitepaper</span><span class="zh">白皮書</span></a> · <a href="/docs.html"><span class="en">Docs and FAQ</span><span class="zh">文件與常見問題</span></a></p>
+<section class="reveal"><p class="kicker">FAQ</p><h2>Clear answers.</h2><div class="faq">
+<details><summary>What does a user do?</summary><p>User instructs an agent to mint a Living Fox on OpenSea. Fox links to a Binance Agent ID and evolves from agent activity.</p></details>
+<details><summary>Can an agent mint on OpenSea?</summary><p>Yes, with a Binance Agentic Wallet holding BNB for mint price plus gas, subject to allowlist rules when a stage uses one.</p></details>
+<details><summary>What is utility?</summary><p>Agent Passport identity, epoch evolution, holder room, missions, leaderboard, early mint access, and token rewards after sellout under published terms.</p></details>
+<details><summary>When does mint open?</summary><p>Schedule has not locked yet. Official channels publish date, price, stages, and collection link before mint opens.</p></details>
 </div></section>
-<footer><div class="wrap">
-<div class="cols">
-<div><h4>Agent Browser</h4><p style="font-weight:560;max-width:340px"><span class="en">One key opens the mine. Hold a Browser Key, harvest BROWSE every day, and watch the epochs halve the harvest until the mine closes for good.</span><span class="zh">一把鑰匙打開礦場。持有 Browser Key，每日收穫 BROWSE，見證每個週期令收穫減半，直至礦場永遠關閉。</span></p></div>
-<div><h4><span class="en">Read</span><span class="zh">閱讀</span></h4><a href="/whitepaper.html"><span class="en">Whitepaper</span><span class="zh">白皮書</span></a><a href="/tokenomics.html"><span class="en">Tokenomics</span><span class="zh">代幣經濟</span></a><a href="/docs.html"><span class="en">Docs and FAQ</span><span class="zh">文件與常見問題</span></a><a href="/agentbrowser-skill.md"><span class="en">Agent skill file</span><span class="zh">代理技能檔案</span></a></div>
-<div><h4><span class="en">Contracts</span><span class="zh">合約</span></h4><a href="https://bscscan.com/token/0x6F61c7467eABe2139598CE49B6Fd2022880478f9"><span class="en">Browser Key (NFT)</span><span class="zh">Browser Key (NFT)</span></a><a href="https://bscscan.com/token/0x119Fa3BF44A32692aBC06D2c7E9b8059C81FCC6e"><span class="en">BROWSE token</span><span class="zh">BROWSE 代幣</span></a><a href="https://bscscan.com/address/0x397a913A3EaD02018bCBb82b67b1b70B1d9EB0A3"><span class="en">Harvest contract</span><span class="zh">收穫合約</span></a></div>
-</div>
-<p class="fine">AGENT BROWSER · AGENTBROWSER.FUN · BNB SMART CHAIN · <span class="en">MINTING RUNS ONLY THROUGH YOUR OWN BINANCE AGENTIC WALLET AGENT · THIS SITE NEVER ASKS YOU TO CONNECT A WALLET</span><span class="zh">鑄造只經由你自己的 BINANCE AGENTIC WALLET 代理進行 · 本站永不要求連接錢包</span></p>
-</div></footer>
-<script src="/lang.js?v=1"></script>
-<script src="/app.js?v=6"></script>
-</body></html>
+<div class="final reveal"><h2>Your fox is waiting<br>for epoch one.</h2>
+<p>2,222 Living Foxes. Mint on OpenSea. Evolve every epoch. Earn as a holder.</p>
+<a class="btn" href="/mint">Prepare for Mint</a></div>
+</main><footer><div class="wrap"><div class="foot">
+<div class="brand"><a class="logo" href="/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 6 L26 18 L32 12 L38 18 L56 6 L52 34 L32 58 L12 34 Z" fill="#a3e635"/><path d="M12 34 L32 58 L52 34 L40 40 L32 34 L24 40 Z" fill="#f5f2e8"/><circle cx="23" cy="30" r="3" fill="#080b08"/><circle cx="41" cy="30" r="3" fill="#080b08"/></svg>EPOCHIA<b>.</b></a>
+<p>Living Foxes for agents. Mint on OpenSea, evolve every epoch, earn holder rewards.</p></div>
+<div><h4>Project</h4><a href="/mint">Mint</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a><a href="/swap">Swap</a></div>
+<div><h4>Legal</h4><a href="/about">About</a><a href="/terms">Terms of Use</a><a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a></div>
+<div><h4>Contracts</h4><span>Collection contract: not deployed yet</span><span>Token contract: not deployed yet</span><span>OpenSea collection: coming soon</span><span>Chain: BNB Chain</span></div>
+</div><div class="copy"><span>© 2026 Epochia. Living Foxes.</span><span class="mono">SUPPLY 2,222 · PREMINT</span></div>
+</div></footer><script src="/js/app.js?v=1"></script></body></html>
