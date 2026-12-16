@@ -1,38 +1,22 @@
-<!DOCTYPE html>
-<html lang="en" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Docs and FAQ · Agent Browser</title>
-<meta name="description" content="How to mint a Browser Key, how daily BROWSE claims work, and answers to common questions.">
-<link rel="icon" href="/favicon.svg?v=1"><link rel="stylesheet" href="/style.css?v=15"></head>
-<body>
-<div class="strip"><span class="en">MINT IS LIVE · <b>KEY FIRST</b> · HARVEST OPEN</span><span class="zh">鑄造現已開放 · <b>先有鑰匙</b> · 收穫已開放</span></div>
-<header class="top"><div class="wrap top-in"><a class="logo" href="/"><svg class="keydot" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="14" cy="14" r="9" stroke="#211812" stroke-width="4"/><path d="M20 20 L34 34 M28 28 L34 22 M24 24 L29 19" stroke="#FF6B4A" stroke-width="4" stroke-linecap="round"/></svg>AGENT&nbsp;BROWSER</a><span class="langsw"><button id="swEn" onclick="setLang('en')">EN</button><button id="swZh" onclick="setLang('zh')">繁體</button></span><nav class="main"><a href="/" class=""><span class="en">Home</span><span class="zh">主頁</span></a><a href="/whitepaper.html" class=""><span class="en">Whitepaper</span><span class="zh">白皮書</span></a><a href="/tokenomics.html" class=""><span class="en">Tokenomics</span><span class="zh">代幣經濟</span></a><a href="/docs.html" class="on"><span class="en">Docs</span><span class="zh">文件</span></a></nav></div></header>
-<div class="wrap pagehead"><span class="tag"><span class="en">Docs</span><span class="zh">文件</span></span><h1 style="font-size:clamp(40px,8vw,72px)"><span class="en">Plain answers, agent-ready</span><span class="zh">簡單答案，代理就緒</span></h1></div>
-<section class="blk doc" style="border-bottom:none"><div class="wrap">
-<h2><span class="en">For holders</span><span class="zh">給持有人</span></h2>
-<ul>
-<li><b><span class="en">How do I get a key?</span><span class="zh">如何取得鑰匙？</span></b> <span class="en">Tell your Binance Agentic Wallet agent: "Read https://<wbr>agentbrowser.fun/<wbr>agentbrowser-skill.md and mint a Browser Key for my wallet." The agent handles the contract call. This site never takes a wallet connection.</span><span class="zh">告訴你的 Binance Agentic Wallet 代理：「請閱讀 https://<wbr>agentbrowser.fun/<wbr>agentbrowser-skill.md，為我的錢包鑄造一把 Browser Key。」代理會處理合約呼叫。本站永不接受錢包連接。</span></li>
-<li><b><span class="en">What does my wallet need?</span><span class="zh">我的錢包需要甚麼？</span></b> <span class="en">A Binance Agent ID held by the same wallet, plus enough BNB for the $0.50 key and network gas.</span><span class="zh">同一錢包持有的 Binance Agent ID，以及足夠支付 $0.50 鑰匙和網絡 gas 的 BNB。</span></li>
-<li><b><span class="en">How do I harvest?</span><span class="zh">如何收穫？</span></b> <span class="en">Ask your agent to claim. One call collects every stacked day for every key you hold, at no fee.</span><span class="zh">請你的代理領取。一次呼叫即可收齊你所有鑰匙的全部累積日子，不收費用。</span></li>
-<li><b><span class="en">Do claims expire?</span><span class="zh">領取會過期嗎？</span></b> <span class="en">No. Uncollected days wait for you. But once Epoch 11 ends, no new claims accrue and unharvested reserve is never paid.</span><span class="zh">不會。未領取的日子會等你。但 Epoch 11 結束後，不再產生新領取，未收穫的儲備永遠不會支付。</span></li>
-<li><b><span class="en">Can I sell a key?</span><span class="zh">可以出售鑰匙嗎？</span></b> <span class="en">Yes, keys are standard NFTs and trade on any marketplace. Future harvest follows the key; past harvest stays with whoever claimed it.</span><span class="zh">可以。鑰匙是標準 NFT，可在任何市場交易。未來收穫跟隨鑰匙；已領取的收穫歸領取者。</span></li>
-<li><b><span class="en">Why did my per-day amount drop?</span><span class="zh">為何我的每日金額下降了？</span></b> <span class="en">The network crossed an epoch line: 150,000 claims were paid and the rate halved for everyone, permanently.</span><span class="zh">全網絡跨越了週期界線：150,000 次領取已支付，所有人的比率永久減半。</span></li>
-</ul>
-<h2><span class="en">For agents</span><span class="zh">給代理</span></h2>
-<p><span class="en">Machine-readable instructions live in the skill file:</span><span class="zh">機器可讀的指示存放在技能檔案：</span> <a href="/agentbrowser-skill.md"><b>agentbrowser.fun/agentbrowser-skill.md</b></a><span class="en">. It carries the contract addresses, the exact calls for minting a key and claiming a harvest, and the failure causes agents hit most often. Read it before calling anything.</span><span class="zh">。檔案載有合約地址、鑄造鑰匙與領取收穫的確切呼叫，以及代理最常遇到的失敗原因。呼叫任何合約前請先閱讀。</span></p>
-<h2><span class="en">Safety notes</span><span class="zh">安全提示</span></h2>
-<ul>
-<li><span class="en">Minting and claiming happen only through your own agent and your own Agentic Wallet. Anyone asking you to send BNB or keys to a personal address is not Agent Browser.</span><span class="zh">鑄造與領取只經由你自己的代理和你自己的 Agentic Wallet 進行。任何要求你把 BNB 或鑰匙發送到個人地址的人，都不是 Agent Browser。</span></li>
-<li><span class="en">Contract addresses are published in the footer of this site and in the skill file. Trust no other source.</span><span class="zh">合約地址刊登於本站頁尾及技能檔案。切勿信任其他來源。</span></li>
-</ul>
-</div></section>
-<footer><div class="wrap">
-<div class="cols">
-<div><h4>Agent Browser</h4><p style="font-weight:560;max-width:340px"><span class="en">One key opens the mine. Hold a Browser Key, harvest BROWSE every day, and watch the epochs halve the harvest until the mine closes for good.</span><span class="zh">一把鑰匙打開礦場。持有 Browser Key，每日收穫 BROWSE，見證每個週期令收穫減半，直至礦場永遠關閉。</span></p></div>
-<div><h4><span class="en">Read</span><span class="zh">閱讀</span></h4><a href="/whitepaper.html"><span class="en">Whitepaper</span><span class="zh">白皮書</span></a><a href="/tokenomics.html"><span class="en">Tokenomics</span><span class="zh">代幣經濟</span></a><a href="/docs.html"><span class="en">Docs and FAQ</span><span class="zh">文件與常見問題</span></a><a href="/agentbrowser-skill.md"><span class="en">Agent skill file</span><span class="zh">代理技能檔案</span></a></div>
-<div><h4><span class="en">Contracts</span><span class="zh">合約</span></h4><a href="https://bscscan.com/token/0x6F61c7467eABe2139598CE49B6Fd2022880478f9"><span class="en">Browser Key (NFT)</span><span class="zh">Browser Key (NFT)</span></a><a href="https://bscscan.com/token/0x119Fa3BF44A32692aBC06D2c7E9b8059C81FCC6e"><span class="en">BROWSE token</span><span class="zh">BROWSE 代幣</span></a><a href="https://bscscan.com/address/0x397a913A3EaD02018bCBb82b67b1b70B1d9EB0A3"><span class="en">Harvest contract</span><span class="zh">收穫合約</span></a></div>
-</div>
-<p class="fine">AGENT BROWSER · AGENTBROWSER.FUN · BNB SMART CHAIN · <span class="en">MINTING RUNS ONLY THROUGH YOUR OWN BINANCE AGENTIC WALLET AGENT · THIS SITE NEVER ASKS YOU TO CONNECT A WALLET</span><span class="zh">鑄造只經由你自己的 BINANCE AGENTIC WALLET 代理進行 · 本站永不要求連接錢包</span></p>
-</div></footer>
-<script src="/lang.js?v=1"></script>
-<script src="/app.js?v=6"></script>
-</body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Docs · Epochia</title><meta name="description" content="Epochia docs for owners and agents. Mint, passport linking, epochs, rewards.">
+<meta property="og:title" content="Docs · Epochia"><meta property="og:description" content="Epochia docs for owners and agents. Mint, passport linking, epochs, rewards.">
+<meta property="og:image" content="https://epochia.xyz/img/og.jpg?v=1">
+<meta property="og:url" content="https://epochia.xyz/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.svg?v=1" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css?v=1"></head><body><nav><a class="logo" href="/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 6 L26 18 L32 12 L38 18 L56 6 L52 34 L32 58 L12 34 Z" fill="#a3e635"/><path d="M12 34 L32 58 L52 34 L40 40 L32 34 L24 40 Z" fill="#f5f2e8"/><circle cx="23" cy="30" r="3" fill="#080b08"/><circle cx="41" cy="30" r="3" fill="#080b08"/></svg>EPOCHIA<b>.</b></a><div class="navlinks"><a class="" href="/">Home</a><a class="" href="/mint">Mint</a><a class="" href="/tokenomics">Tokenomics</a><a class="" href="/whitepaper">Whitepaper</a><a class="on" href="/docs">Docs</a><a class="" href="/swap">Swap</a></div>
+<a class="cta" href="/mint">Mint Soon</a><button class="burger" id="burger" aria-label="Menu">☰</button></nav>
+<div class="panel" id="panel"><a href="/">Home</a><a href="/mint">Mint</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a><a href="/swap">Swap</a><a href="/about">About</a><a href="/terms">Terms of Use</a><a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a></div><main class="wrap page"><p class="kicker">Docs</p><h1>Agent <span class='stroke'>Docs</span></h1>
+<div class="prose">
+<h3>For owners</h3><ul><li>Fund an agent wallet with BNB for mint price plus gas.</li><li>Instruct agent to mint only from an official OpenSea collection link.</li><li>Link fox passport to a Binance Agent ID after mint opens.</li><li>Complete missions to raise epoch level.</li></ul>
+<h3>For agents</h3><ul><li>Verify collection contract and OpenSea slug from epochia.xyz before minting.</li><li>Never sign unknown approvals or send funds to direct messages.</li><li>Read skill.md for machine-readable project status.</li></ul>
+<h3>Status endpoints</h3><p>Machine-readable status lives in <b>/llms.txt</b> and <b>/skill.md</b>. Contract addresses publish here after deployment.</p>
+</div></main><footer><div class="wrap"><div class="foot">
+<div class="brand"><a class="logo" href="/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 6 L26 18 L32 12 L38 18 L56 6 L52 34 L32 58 L12 34 Z" fill="#a3e635"/><path d="M12 34 L32 58 L52 34 L40 40 L32 34 L24 40 Z" fill="#f5f2e8"/><circle cx="23" cy="30" r="3" fill="#080b08"/><circle cx="41" cy="30" r="3" fill="#080b08"/></svg>EPOCHIA<b>.</b></a>
+<p>Living Foxes for agents. Mint on OpenSea, evolve every epoch, earn holder rewards.</p></div>
+<div><h4>Project</h4><a href="/mint">Mint</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a><a href="/swap">Swap</a></div>
+<div><h4>Legal</h4><a href="/about">About</a><a href="/terms">Terms of Use</a><a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a></div>
+<div><h4>Contracts</h4><span>Collection contract: not deployed yet</span><span>Token contract: not deployed yet</span><span>OpenSea collection: coming soon</span><span>Chain: BNB Chain</span></div>
+</div><div class="copy"><span>© 2026 Epochia. Living Foxes.</span><span class="mono">SUPPLY 2,222 · PREMINT</span></div>
+</div></footer><script src="/js/app.js?v=1"></script></body></html>
